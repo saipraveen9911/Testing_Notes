@@ -1,9 +1,31 @@
 # Manual testing Notes
 
 ## 1. What is SDLC?
-> ddfd
+> SDLC stands for **Software Development Life Cycle**. It is a structured set of phases followed to build high-quality software.
+>
+>1. **Requirements Analysis** : Gathering and analyzing business requirements from the client or Product Owner, and documenting them in an SRS (Software Requirement Specification).
+>2. **System Design** : Designing the system architecture, database, and UI based on the requirements before development starts.
+>3. **Coding** : Writing the actual source code according to the design specifications.
+>4. **Testing** : Testing the developed software to verify that it meets all requirements and is free of **critical** defects.
+>5. **Deployment** : Releasing the tested product into the production environment so customers can use it.
+>6. **Maintenance** : Monitoring the live application and providing support to fix any **post-production** issues or add updates.
 
-## 2. what is STLC?
+## 2. What is difference between product and project?
+> A **Product** is built for a broad market of end-users and evolves continuously over time based on customer feedback, whereas a **Project** is built to meet a specific client's requirements with a fixed start date, end date, and budget.
+
+## 3. what is STLC?
+> STLC stands for **Software Testing Life Cycle**. It is a sequence of phases followed by the QA team to ensure the software meets quality standards.
+>
+> 1. **Requirement Analysis**: Reviewing the requirements (SRS / User Stories) to understand what needs to be tested.
+> 2. **Test Planning**: Defining the testing scope, strategy, schedule, tools, and team responsibilities in a Test Plan.
+> 3. **Test Case Development**: Writing detailed test cases, preparing test data, and creating automation scripts.
+> 4. **Test Environment Setup**: Configuring the hardware, software, and test servers required to run the tests.
+> 5. **Test Execution**: Running the test cases, logging bugs if actual results don't match expected results, and retesting fixes.
+> 6. **Test Closure**: Evaluating test coverage, sharing the Test Closure Report, and signing off once exit criteria are met.
+
+## 4. What is the entry and exit criterial of Testing
+>**Entry Criteria** are the minimum conditions that must be met before starting a testing phase, 
+>**Exit Criteria** are the conditions that must be fulfilled before completing or signing off on testing."
 
 ## 3. What is Agile methodology
 
