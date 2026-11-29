@@ -1,4 +1,7 @@
-.obsidian
+# Obsidian settings
+.obsidian/
+
+# Reference materials
 Books/
 Claude/
 print/
