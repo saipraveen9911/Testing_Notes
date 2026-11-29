@@ -1,6 +1,5 @@
-<h1 style="color: #087F73; font-size: 26px; margin-bottom: 12px; text-align: center;">Playwright Notes </h1>
+# Playwright Notes 
 
-<h2 style="color: #087F73; font-size: 20px; margin-bottom: 12px;">Index </h2>
 
 <h2 style="color: #087F73; font-size: 20px; margin-bottom: 12px;">Playwright Terminal Commands </h2>
 

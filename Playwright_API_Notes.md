@@ -112,6 +112,7 @@ postman token : 91dab0f3f7b9874
     <tr style="border-bottom: 1px solid #e5e7eb;">
       <td style="padding: 10px 16px; border-right: 1px solid #e5e7eb;"><code style="background-color: #f1f5f9; color: #991b1b; padding: 2px 6px; border-radius: 4px; font-family: monospace;">408</code></td>
       <td style="padding: 10px 16px; border-right: 1px solid #e5e7eb;"><strong>Request Timeout</strong></td>
+      
       <td style="padding: 10px 16px; color: #374151;">Server timed out waiting for the complete request from the client.</td>
     </tr>
     <tr style="border-bottom: 1px solid #e5e7eb;">
